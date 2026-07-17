@@ -38,8 +38,8 @@ app.run()
 name = Signal("Alice")
 age = Signal(30)
 
-name.value          # "Alice"
-name.set("Bob")     # triggers updates everywhere
+name.value
+name.set("Bob")
 ```
 
 ### Components
